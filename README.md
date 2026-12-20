@@ -47,7 +47,7 @@
 - **Graduate AI/ML Engineer (Trainee) – Fellow** — CRHDRI.AI Software and Device Technologies Pvt. Ltd. *(Dec 2026 – Present, Remote)*
   Working on AI-enabled web applications, LLM-based solutions and backend development.
 - **AI/ML Intern** — CRHDRI.AI Software and Device Technologies Pvt. Ltd. *(Sep 2026 – Dec 2026, Remote)*
-  Built and enhanced features for a multi-portal school management platform (enrollment, fees, marks and results, PDF reports, Excel bulk uploads, timetable, attendance and leave), contributed to an AI-powered learning app for school students, and worked on AI chatbots for information retrieval.
+  Built and enhanced features for a multi-portal school management platform, contributed to an AI-powered learning app for school students, and worked on AI chatbots for information retrieval.
 - **AI/ML Intern** — Detagenix Pvt. Ltd. *(Mar 2026 – Jun 2026, Remote)*
   Built a lead discovery agent, lead-conversion prediction models and a Claude-powered resume parsing pipeline.
 
