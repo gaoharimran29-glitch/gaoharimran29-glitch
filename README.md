@@ -42,6 +42,15 @@
 
 ---
 
+### Experience
+
+- **Graduate AI/ML Engineer (Trainee) – Fellow** — CRHDRI.AI Software and Device Technologies Pvt. Ltd. *(Dec 2026 – Present, Remote)*
+  Working on AI-enabled web applications, LLM-based solutions and backend development.
+- **AI/ML Intern** — CRHDRI.AI Software and Device Technologies Pvt. Ltd. *(Sep 2026 – Dec 2026, Remote)*
+  Built and enhanced features for a multi-portal school management platform (enrollment, fees, marks and results, PDF reports, Excel bulk uploads, timetable, attendance and leave), contributed to an AI-powered learning app for school students, and worked on AI chatbots for information retrieval.
+- **AI/ML Intern** — Detagenix Pvt. Ltd. *(Mar 2026 – Jun 2026, Remote)*
+  Built a lead discovery agent, lead-conversion prediction models and a Claude-powered resume parsing pipeline.
+
 ## Open Source Contributions
 
 ### Maintainer
@@ -121,6 +130,14 @@ As a maintainer, I:
   </a>
   <img src="https://img.shields.io/badge/FastMCP-000000?style=for-the-badge&logo=protocols&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+</p>
+
+**Backend**
+
+<p>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
 </p>
 
 ---
