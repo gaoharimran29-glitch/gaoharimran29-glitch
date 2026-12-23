@@ -17,7 +17,7 @@
   <a href="mailto:gaoharimran3@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://drive.google.com/file/d/1dV-kiYkZ9IsVAiLwALlWJYvxKE4VC08_/view?usp=drive_link">
+  <a href="https://drive.google.com/file/d/1oA7ZA77omMtGPxWZ1L6s8b0GUOl-JwL4/view?usp=drive_link">
     <img src="https://img.shields.io/badge/Resume-View_CV-FF5722?style=for-the-badge&logo=readdotcv&logoColor=white" />
   </a>
 </p>
